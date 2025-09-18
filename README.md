@@ -12,7 +12,13 @@
 
   <section>
     <h2>Professional Summary</h2>
-    <p>IT professional experienced with Linux, Windows, networking, scripting, and system administration.</p>
+    <p>I’m an IT professional with hands-on experience in Linux system administration, Microsoft server technologies, and networking. My background includes managing Red Hat and Ubuntu servers, administering Windows environments through MCSE training, and applying CCNA-level networking skills to keep systems secure and connected.
+
+On the Linux side, I’ve handled installations, user and group management, security hardening, patching, and service configuration. I’m comfortable troubleshooting OS and application issues, automating tasks with Bash, and running core services like Apache, Nginx, and databases.
+
+From the Microsoft track, I’ve worked with Active Directory, DNS, DHCP, and Group Policy to manage enterprise environments. My networking foundation covers routing, switching, VLANs, and VPNs, ensuring reliable infrastructure across both physical and virtual setups.
+
+This mix of Linux, Windows, and networking gives me the flexibility to support diverse environments and approach problems with a full-stack perspective.</p>
   </section>
 
   <section>
@@ -33,6 +39,7 @@
       <ul>
         <li>Managed Linux servers and backups</li>
         <li>Configured automation scripts</li>
+        <li>Microsoft Administrator</li>
       </ul>
     </article>
   </section>
